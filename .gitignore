@@ -1,0 +1,10 @@
+.vscode/
+.idea/
+
+# macos
+.DS_Store
+
+# go
+go.sum
+
+# proto
